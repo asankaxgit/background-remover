@@ -1,11 +1,11 @@
-<div align="center">
+﻿<div align="center">
 
-# 🖼️ Remove Background · Python
+# ðŸ–¼ï¸ Remove Background Â· Python
 
 ### Strip the background out of any image in one clean call.
 
 A tiny, dependency-light Python tool that removes image backgrounds using the
-**[remove.bg](https://www.remove.bg) API** — perfect for product shots,
+**[remove.bg](https://www.remove.bg) API** â€” perfect for product shots,
 portraits, profile pictures, and design assets.
 
 <br>
@@ -15,26 +15,26 @@ portraits, profile pictures, and design assets.
 ![Requests](https://img.shields.io/badge/HTTP-requests-2C2D72?style=for-the-badge&logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/Use-Educational-blue?style=for-the-badge)
 
-![Stars](https://img.shields.io/github/stars/asankaxgit/Remove-Background-Python-OpenCV?style=flat-square&color=yellow)
-![Forks](https://img.shields.io/github/forks/asankaxgit/Remove-Background-Python-OpenCV?style=flat-square&color=blue)
-![Last Commit](https://img.shields.io/github/last-commit/asankaxgit/Remove-Background-Python-OpenCV?style=flat-square)
+![Stars](https://img.shields.io/github/stars/asankaxgit/background-remover?style=flat-square&color=yellow)
+![Forks](https://img.shields.io/github/forks/asankaxgit/background-remover?style=flat-square&color=blue)
+![Last Commit](https://img.shields.io/github/last-commit/asankaxgit/background-remover?style=flat-square)
 
 </div>
 
 ---
 
 ```text
-   ┌─────────────┐          ┌─────────────┐
-   │  ███ INPUT  │          │   OUTPUT    │
-   │  ██ 🧍 ███  │  ──►──►  │      🧍      │
-   │  ███████████│  remove  │ (transparent)│
-   └─────────────┘   .bg    └─────────────┘
+   â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”          â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
+   â”‚  â–ˆâ–ˆâ–ˆ INPUT  â”‚          â”‚   OUTPUT    â”‚
+   â”‚  â–ˆâ–ˆ ðŸ§ â–ˆâ–ˆâ–ˆ  â”‚  â”€â”€â–ºâ”€â”€â–º  â”‚      ðŸ§      â”‚
+   â”‚  â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ”‚  remove  â”‚ (transparent)â”‚
+   â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜   .bg    â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
 ```
 
-## 📖 Overview
+## ðŸ“– Overview
 
 This tool sends an image to the **remove.bg** cloud API and saves the returned
-cutout — the subject isolated on a transparent background — to disk. It's
+cutout â€” the subject isolated on a transparent background â€” to disk. It's
 intentionally minimal: just `requests` and `shutil`, a single function, and
 clear success/error messages.
 
@@ -42,35 +42,35 @@ clear success/error messages.
 > high-quality results rather than a local OpenCV pipeline. No heavy computer
 > vision dependencies are required.
 
-## ✨ Features
+## âœ¨ Features
 
 | | Feature |
 |:--:|:--|
-| 🎯 | **One-call background removal** via the remove.bg API |
-| 🪶 | **Lightweight** — only `requests` + `shutil` |
-| 🧾 | **Clear feedback** — readable success and error messages |
-| 🖇️ | **Streamed download** — writes the result efficiently to disk |
-| 🔌 | **Easy to integrate** into larger scripts and pipelines |
+| ðŸŽ¯ | **One-call background removal** via the remove.bg API |
+| ðŸª¶ | **Lightweight** â€” only `requests` + `shutil` |
+| ðŸ§¾ | **Clear feedback** â€” readable success and error messages |
+| ðŸ–‡ï¸ | **Streamed download** â€” writes the result efficiently to disk |
+| ðŸ”Œ | **Easy to integrate** into larger scripts and pipelines |
 
-## 🧰 Prerequisites
+## ðŸ§° Prerequisites
 
-- 🐍 **Python 3.x**
-- 📦 **`requests`** library
-- 🔑 A **remove.bg API key** — grab a free one at [remove.bg/api](https://www.remove.bg/api)
-- 🖼️ An **input image** (`.jpg`, `.png`, …)
+- ðŸ **Python 3.x**
+- ðŸ“¦ **`requests`** library
+- ðŸ”‘ A **remove.bg API key** â€” grab a free one at [remove.bg/api](https://www.remove.bg/api)
+- ðŸ–¼ï¸ An **input image** (`.jpg`, `.png`, â€¦)
 
-## 🚀 Installation
+## ðŸš€ Installation
 
 ```bash
 # Clone the repository
-git clone https://github.com/asankaxgit/Remove-Background-Python-OpenCV.git
+git clone https://github.com/asankaxgit/background-remover.git
 cd Remove-Background-Python-OpenCV
 
 # Install the only dependency
 pip install requests
 ```
 
-## ⚙️ Usage
+## âš™ï¸ Usage
 
 1. Open `removebg.py` and set your key and paths:
 
@@ -86,18 +86,18 @@ output_image_path = "output.png"
 python3 removebg.py
 ```
 
-3. Your cutout is saved to `output.png`. ✅
+3. Your cutout is saved to `output.png`. âœ…
 
-## 🔒 Best Practices
+## ðŸ”’ Best Practices
 
 | Topic | Recommendation |
 |:--|:--|
-| 🔑 **API key** | Store it in an environment variable, **not** in source code |
-| 📊 **API limits** | Check your remove.bg plan for monthly usage caps |
-| ⚖️ **Legal use** | Follow the remove.bg Terms of Service and applicable laws |
+| ðŸ”‘ **API key** | Store it in an environment variable, **not** in source code |
+| ðŸ“Š **API limits** | Check your remove.bg plan for monthly usage caps |
+| âš–ï¸ **Legal use** | Follow the remove.bg Terms of Service and applicable laws |
 
 <details>
-<summary>💡 Tip: load your key from the environment</summary>
+<summary>ðŸ’¡ Tip: load your key from the environment</summary>
 
 ```python
 import os
@@ -110,24 +110,24 @@ export REMOVEBG_API_KEY="your-api-key-here"
 
 </details>
 
-## ⚠️ Disclaimer
+## âš ï¸ Disclaimer
 
 > For **educational and research purposes only**. Comply with all applicable
 > laws and the remove.bg API terms of service. Use at your own risk.
 
-## 📄 License
+## ðŸ“„ License
 
-© 2025 **asankaxgit**. All Rights Reserved. See [`LICENSE`](LICENSE) for details.
+Â© 2025 **asankaxgit**. All Rights Reserved. See [`LICENSE`](LICENSE) for details.
 
-## 📬 Contact
+## ðŸ“¬ Contact
 
-Open an [issue](https://github.com/asankaxgit/Remove-Background-Python-OpenCV/issues)
+Open an [issue](https://github.com/asankaxgit/background-remover/issues)
 or email **asankax@proton.me**.
 
 <div align="center">
 
 ---
 
-Made with 🐍 · ⭐ Star the repo if it saved you some clicks!
+Made with ðŸ Â· â­ Star the repo if it saved you some clicks!
 
 </div>
